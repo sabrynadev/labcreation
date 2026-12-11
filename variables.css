@@ -1,0 +1,25 @@
+:root {
+  color-scheme: dark;
+  --bg: #07110b;
+  --panel: #102419;
+  --green: #28563a;
+  --accent: #a8e063;
+  --accent-soft: #c6e99c;
+  --text: #f4f7f2;
+  --muted: #a9baab;
+  --line: #243a2a;
+  --paper: #f2f5ee;
+  --ink: #15251a;
+  --ink-muted: #475c4d;
+  --sage: #dce8d5;
+  --paper-line: #c9d5c6;
+  --heading: 'Space Grotesk Variable', 'Arial', sans-serif;
+  --body: 'Manrope Variable', 'Arial', sans-serif;
+  --mono: 'IBM Plex Mono', 'Courier New', monospace;
+  --gutter: clamp(20px, 5.2vw, 100px);
+  --wrap: 1320px;
+  --section: clamp(70px, 8vw, 132px);
+  --radius: 7px;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --speed: .32s;
+}

@@ -1,0 +1,15 @@
+.preloader { position: fixed; inset: 0; z-index: 60; display: grid; justify-content: center; align-content: center; justify-items: center; gap: 14px; clip-path: inset(0 0 0 0); background: #07110b; color: var(--accent-soft); pointer-events: none; }
+.preloader span { font: 500 .8rem var(--mono); letter-spacing: .16em; }
+.preloader svg { animation: preload-shape .6s var(--ease) both; }
+.preloader i { width: 85px; height: 1px; background: currentColor; animation: loader-progress .55s var(--ease) both; transform-origin: left; }
+.hero-instrument-motion { animation: instrument-float 11s ease-in-out infinite alternate; }
+.hero-spotlight { animation: ambient 8s ease-in-out infinite alternate; }
+.scroll-cue svg { animation: scroll-nudge 2.6s ease-in-out infinite; }
+@keyframes preload-shape { from { opacity: .15; transform: rotate(-55deg) scale(.72); } to { opacity: 1; transform: rotate(0) scale(1); } }
+@keyframes loader-progress { from { transform: scaleX(.07); } to { transform: scaleX(1); } }
+@keyframes ambient { from { opacity: .44; } to { opacity: .92; } }
+@keyframes instrument-float { from { translate: 0 -5px; } to { translate: 0 7px; } }
+@keyframes scroll-nudge { 0%, 44%, 100% { transform: translateY(0); } 57% { transform: translateY(3px); } 70% { transform: translateY(-2px); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important; }
+}
